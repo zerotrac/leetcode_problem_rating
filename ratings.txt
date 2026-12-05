@@ -699,6 +699,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 2020.2671013813	4123	Minimum Cost to Delete Array	删除数组的最小代价	minimum-cost-to-delete-array	weekly-contest-529	Q4
 2020.1846215023	3027	Find the Number of Ways to Place People II	人员站位的方案数 II	find-the-number-of-ways-to-place-people-ii	biweekly-contest-123	Q4
 2019.9859462755	2547	Minimum Cost to Split an Array	拆分数组的最小代价	minimum-cost-to-split-an-array	weekly-contest-329	Q4
+2019.7704290458	4128	Weighted Range Sum Queries	查询子数组加权和	weighted-range-sum-queries	weekly-contest-530	Q4
 2019.5399647546	909	Snakes and Ladders	蛇梯棋	snakes-and-ladders	weekly-contest-103	Q2
 2018.8785710598	3645	Maximum Total from Optimal Activation Order	最优激活顺序得到的最大总和	maximum-total-from-optimal-activation-order	weekly-contest-462	Q3
 2016.2085876254	3008	Find Beautiful Indices in the Given Array II	找出数组中的美丽下标 II	find-beautiful-indices-in-the-given-array-ii	weekly-contest-380	Q4
@@ -967,6 +968,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 1848.7382534340	4122	Earliest Signal Activation Times	信号激活的最早时刻	earliest-signal-activation-times	weekly-contest-529	Q3
 1848.5480405143	3180	Maximum Total Reward Using Operations I	执行操作可获得的最大总奖励 I	maximum-total-reward-using-operations-i	weekly-contest-401	Q3
 1848.1765176884	3747	Count Distinct Integers After Removing Zeros	统计移除零后不同整数的数目	count-distinct-integers-after-removing-zeros	weekly-contest-476	Q3
+1848.1216596183	4127	Maximum Billboard Revenue	最大广告牌收益	maximum-billboard-revenue	weekly-contest-530	Q3
 1848.0912848518	1177	Can Make Palindrome from Substring	构建回文串检测	can-make-palindrome-from-substring	weekly-contest-152	Q3
 1847.5451577224	3676	Count Bowl Subarrays	碗子数组的数目	count-bowl-subarrays	weekly-contest-466	Q3
 1847.3433772442	3297	Count Substrings That Can Be Rearranged to Contain a String I	统计重新排列后包含另一个字符串的子字符串数目 I	count-substrings-that-can-be-rearranged-to-contain-a-string-i	weekly-contest-416	Q3
@@ -1978,6 +1980,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 1369.0831115500	3674	Minimum Operations to Equalize Array	数组元素相等的最小操作次数	minimum-operations-to-equalize-array	weekly-contest-466	Q1
 1369.0113807552	3179	Find the N-th Value After K Seconds	K 秒后第 N 个元素的值	find-the-n-th-value-after-k-seconds	weekly-contest-401	Q2
 1369.0053354603	1370	Increasing Decreasing String	上升下降字符串	increasing-decreasing-string	biweekly-contest-21	Q1
+1368.9073616961	4126	Count Valid K-Distance Strings	统计有效的 K 距离字符串数目	count-valid-k-distance-strings	weekly-contest-530	Q2
 1368.6653311461	3095	Shortest Subarray With OR at Least K I	或值至少 K 的最短子数组 I	shortest-subarray-with-or-at-least-k-i	biweekly-contest-127	Q1
 1368.0043517215	1576	Replace All ?'s to Avoid Consecutive Repeating Characters	替换所有的问号	replace-all-s-to-avoid-consecutive-repeating-characters	weekly-contest-205	Q1
 1367.0197235097	2515	Shortest Distance to Target String in a Circular Array	到目标字符串的最短距离	shortest-distance-to-target-string-in-a-circular-array	weekly-contest-325	Q1
@@ -2262,6 +2265,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 1266.3414689550	2200	Find All K-Distant Indices in an Array	找出数组中的所有 K 近邻下标	find-all-k-distant-indices-in-an-array	weekly-contest-284	Q1
 1266.3368046515	821	Shortest Distance to a Character	字符的最短距离	shortest-distance-to-a-character	weekly-contest-81	Q1
 1265.8320564115	2549	Count Distinct Numbers on Board	统计桌面上的不同数字	count-distinct-numbers-on-board	weekly-contest-330	Q1
+1265.6208824492	4125	Find the Mirror Exception	找出镜像例外	find-the-mirror-exception	weekly-contest-530	Q1
 1264.4836883082	1736	Latest Time by Replacing Hidden Digits	替换隐藏数字得到的最晚时间	latest-time-by-replacing-hidden-digits	weekly-contest-225	Q1
 1264.4778916192	2248	Intersection of Multiple Arrays	多个数组求交集	intersection-of-multiple-arrays	weekly-contest-290	Q1
 1264.2868345638	2133	Check if Every Row and Column Contains All Numbers	检查是否每一行每一列都包含全部整数	check-if-every-row-and-column-contains-all-numbers	weekly-contest-275	Q1
