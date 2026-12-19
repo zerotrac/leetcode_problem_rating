@@ -747,6 +747,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 1990.2800994214	756	Pyramid Transition Matrix	金字塔转换矩阵	pyramid-transition-matrix	weekly-contest-65	Q3
 1989.5764824732	3844	Longest Almost-Palindromic Substring	最长的准回文子字符串	longest-almost-palindromic-substring	weekly-contest-489	Q3
 1989.5369509422	902	Numbers At Most N Given Digit Set	最大为 N 的数字组合	numbers-at-most-n-given-digit-set	weekly-contest-101	Q3
+1989.2074977633	4142	Smallest Balanced Split Queries	最小平衡分割点	smallest-balanced-split-queries	weekly-contest-532	Q4
 1988.7431900470	2768	Number of Black Blocks	黑格子的数目	number-of-black-blocks	biweekly-contest-108	Q4
 1987.9947081035	3836	Maximum Score Using Exactly K Pairs	恰好 K 个下标对的最大得分	maximum-score-using-exactly-k-pairs	weekly-contest-488	Q4
 1985.2504512337	928	Minimize Malware Spread II	尽量减少恶意软件的传播 II	minimize-malware-spread-ii	weekly-contest-107	Q4
@@ -1204,6 +1205,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 1728.8495630128	3439	Reschedule Meetings for Maximum Free Time I	重新安排会议得到最多空余时间 I	reschedule-meetings-for-maximum-free-time-i	biweekly-contest-149	Q2
 1728.0374911688	3946	Maximum Number of Items From Sale I	购买最多物品数目 I	maximum-number-of-items-from-sale-i	weekly-contest-504	Q2
 1725.4481937307	1011	Capacity To Ship Packages Within D Days	在 D 天内送达包裹的能力	capacity-to-ship-packages-within-d-days	weekly-contest-128	Q3
+1725.3282023958	4141	Longest Subsequence With Prime Differences II	质数差的最长子序列 II	longest-subsequence-with-prime-differences-ii	weekly-contest-532	Q3
 1725.2721958375	3820	Pythagorean Distance Nodes in a Tree	树上的勾股距离节点	pythagorean-distance-nodes-in-a-tree	weekly-contest-486	Q3
 1725.1995150882	2416	Sum of Prefix Scores of Strings	字符串的前缀分数和	sum-of-prefix-scores-of-strings	weekly-contest-311	Q4
 1724.3941649340	2261	K Divisible Elements Subarrays	含最多 K 个可整除元素的子数组	k-divisible-elements-subarrays	weekly-contest-291	Q3
@@ -1640,6 +1642,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 1507.8701119064	892	Surface Area of 3D Shapes	三维形体的表面积	surface-area-of-3d-shapes	weekly-contest-99	Q1
 1507.1617507911	2105	Watering Plants II	给植物浇水 II	watering-plants-ii	weekly-contest-271	Q3
 1506.8958220609	1387	Sort Integers by The Power Value	将整数按权重排序	sort-integers-by-the-power-value	biweekly-contest-22	Q3
+1506.8956059577	4140	Count Pairs With Equal Digit Sum and Index Gap	统计数位和相等且满足下标间距的数对	count-pairs-with-equal-digit-sum-and-index-gap	weekly-contest-532	Q2
 1506.7234154594	3551	Minimum Swaps to Sort by Digit Sum	数位和排序需要的最小交换次数	minimum-swaps-to-sort-by-digit-sum	weekly-contest-450	Q2
 1506.3168035867	4001	Aggregate Two Time Series	聚合两个时间序列	aggregate-two-time-series	weekly-contest-512	Q2
 1505.8669082864	1253	Reconstruct a 2-Row Binary Matrix	重构 2 行二进制矩阵	reconstruct-a-2-row-binary-matrix	weekly-contest-162	Q2
@@ -2080,6 +2083,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 1332.6225967630	1128	Number of Equivalent Domino Pairs	等价多米诺骨牌对的数量	number-of-equivalent-domino-pairs	weekly-contest-146	Q1
 1332.6187879411	2274	Maximum Consecutive Floors Without Special Floors	不含特殊楼层的最大连续楼层数	maximum-consecutive-floors-without-special-floors	weekly-contest-293	Q2
 1332.4653491345	1471	The k Strongest Values in an Array	数组中的 k 个最强值	the-k-strongest-values-in-an-array	weekly-contest-192	Q2
+1331.9218157867	4139	Longest Subsequence With Prime Differences I	质数差的最长子序列 I	longest-subsequence-with-prime-differences-i	weekly-contest-532	Q1
 1331.5287857686	2259	Remove Digit From Number to Maximize Result	移除指定数字得到的最大结果	remove-digit-from-number-to-maximize-result	weekly-contest-291	Q1
 1331.3935128035	2373	Largest Local Values in a Matrix	矩阵中的局部最大值	largest-local-values-in-a-matrix	weekly-contest-306	Q1
 1330.9185778280	1347	Minimum Number of Steps to Make Two Strings Anagram	制造字母异位词的最小步骤数	minimum-number-of-steps-to-make-two-strings-anagram	weekly-contest-175	Q2
