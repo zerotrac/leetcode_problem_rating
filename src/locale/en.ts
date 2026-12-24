@@ -12,4 +12,6 @@ export default {
   problemName: "Title",
   contestName: "Contest",
   rating: "Rating",
+  invalidRatingInterval:
+    "The minimum rating must not be greater than the maximum rating",
 };
