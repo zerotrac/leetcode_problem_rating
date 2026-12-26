@@ -225,6 +225,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 2404.2535453982	3363	Find the Maximum Number of Fruits Collected	最多可收集的水果数目	find-the-maximum-number-of-fruits-collected	biweekly-contest-144	Q4
 2402.6213260468	3276	Select Cells in Grid With Maximum Score	选择矩阵中单元格的最大得分	select-cells-in-grid-with-maximum-score	weekly-contest-413	Q3
 2402.5406421988	3336	Find the Number of Subsequences With Equal GCD	最大公约数相等的子序列数量	find-the-number-of-subsequences-with-equal-gcd	weekly-contest-421	Q3
+2401.1952290175	4151	Sum of Subarray Extremum Ratios IV	子数组极值比之和 IV	sum-of-subarray-extremum-ratios-iv	weekly-contest-533	Q4
 2399.5729141925	920	Number of Music Playlists	播放列表的数量	number-of-music-playlists	weekly-contest-105	Q4
 2398.6136318790	3801	Minimum Cost to Merge Sorted Lists	合并有序列表的最小成本	minimum-cost-to-merge-sorted-lists	weekly-contest-483	Q4
 2397.9722495587	2538	Difference Between Maximum and Minimum Price Sum	最大价值和与最小价值和的差值	difference-between-maximum-and-minimum-price-sum	weekly-contest-328	Q4
@@ -287,6 +288,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 2348.5159376523	1096	Brace Expansion II	花括号展开 II	brace-expansion-ii	weekly-contest-142	Q4
 2347.4483641639	3845	Maximum Subarray XOR with Bounded Range	最大子数组异或值	maximum-subarray-xor-with-bounded-range	weekly-contest-489	Q4
 2346.5717839654	2258	Escape the Spreading Fire	逃离火灾	escape-the-spreading-fire	biweekly-contest-77	Q4
+2345.6385268937	4147	Sum of Subarray Extremum Ratios II	子数组极值比之和 II	sum-of-subarray-extremum-ratios-ii	biweekly-contest-198	Q4
 2345.3418191684	1611	Minimum One Bit Operations to Make Integers Zero	使整数变为 0 的最少操作次数	minimum-one-bit-operations-to-make-integers-zero	weekly-contest-209	Q4
 2345.1150536403	3826	Minimum Partition Score	最小分割分数	minimum-partition-score	biweekly-contest-175	Q4
 2344.3664724791	2478	Number of Beautiful Partitions	完美分割的方案数	number-of-beautiful-partitions	weekly-contest-320	Q4
@@ -941,6 +943,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 1862.3952723083	3998	Transform Binary String Using Subsequence Sort	使用子序列排序转换二进制字符串	transform-binary-string-using-subsequence-sort	weekly-contest-511	Q3
 1861.7421056879	3342	Find Minimum Time to Reach Last Room II	到达最后一个房间的最少时间 II	find-minimum-time-to-reach-last-room-ii	weekly-contest-422	Q3
 1861.4906863586	1993	Operations on Tree	树上的操作	operations-on-tree	biweekly-contest-60	Q3
+1861.3384188166	4146	Maximum Score With Switching and Decay Penalties I	切换和衰减惩罚下的最大得分 I	maximum-score-with-switching-and-decay-penalties-i	biweekly-contest-198	Q3
 1860.7429342910	1996	The Number of Weak Characters in the Game	游戏中弱角色的数量	the-number-of-weak-characters-in-the-game	weekly-contest-257	Q2
 1860.5166780235	2301	Match Substring After Replacement	替换字符后匹配	match-substring-after-replacement	biweekly-contest-80	Q3
 1859.9958119266	3863	Minimum Operations to Sort a String	将一个字符串排序的最小操作次数	minimum-operations-to-sort-a-string	weekly-contest-492	Q3
@@ -1266,6 +1269,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 1698.8200183050	3965	Finish Time of Tasks I	任务完成时间 I	finish-time-of-tasks-i	biweekly-contest-185	Q3
 1697.8500495479	1017	Convert to Base -2	负二进制转换	convert-to-base-2	weekly-contest-130	Q2
 1697.4726349681	3862	Find the Smallest Balanced Index	找出最小平衡下标	find-the-smallest-balanced-index	weekly-contest-492	Q2
+1697.2527237485	4150	Count Good Arrays	统计好数组的数目	count-good-arrays	weekly-contest-533	Q3
 1697.2356875149	1289	Minimum Falling Path Sum II	下降路径最小和  II	minimum-falling-path-sum-ii	biweekly-contest-15	Q4
 1697.0187705319	825	Friends Of Appropriate Ages	适龄的朋友	friends-of-appropriate-ages	weekly-contest-82	Q2
 1696.9920075471	1487	Making File Names Unique	保证文件名唯一	making-file-names-unique	weekly-contest-194	Q2
@@ -1612,6 +1616,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 1523.7317629862	3484	Design Spreadsheet	设计电子表格	design-spreadsheet	biweekly-contest-152	Q2
 1523.4113866454	1829	Maximum XOR for Each Query	每个查询的最大异或值	maximum-xor-for-each-query	biweekly-contest-50	Q3
 1523.2643084719	3152	Special Array II	特殊数组 II	special-array-ii	weekly-contest-398	Q2
+1522.1529003975	4149	Sum of Subarray Extremum Ratios III	子数组极值比之和 III	sum-of-subarray-extremum-ratios-iii	weekly-contest-533	Q2
 1521.9977490324	1615	Maximal Network Rank	最大网络秩	maximal-network-rank	weekly-contest-210	Q2
 1521.7402232638	3091	Apply Operations to Make Sum of Array Greater Than or Equal to k	执行操作使数据元素之和大于等于 K	apply-operations-to-make-sum-of-array-greater-than-or-equal-to-k	weekly-contest-390	Q2
 1521.7133617698	1763	Longest Nice Substring	最长的美好子字符串	longest-nice-substring	biweekly-contest-46	Q1
@@ -1644,6 +1649,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 1506.8958220609	1387	Sort Integers by The Power Value	将整数按权重排序	sort-integers-by-the-power-value	biweekly-contest-22	Q3
 1506.8956059577	4140	Count Pairs With Equal Digit Sum and Index Gap	统计数位和相等且满足下标间距的数对	count-pairs-with-equal-digit-sum-and-index-gap	weekly-contest-532	Q2
 1506.7234154594	3551	Minimum Swaps to Sort by Digit Sum	数位和排序需要的最小交换次数	minimum-swaps-to-sort-by-digit-sum	weekly-contest-450	Q2
+1506.6918993189	4145	Count Subarrays With Exactly Two Equal Endpoints	统计恰好两端等值子数组数目	count-subarrays-with-exactly-two-equal-endpoints	biweekly-contest-198	Q2
 1506.3168035867	4001	Aggregate Two Time Series	聚合两个时间序列	aggregate-two-time-series	weekly-contest-512	Q2
 1505.8669082864	1253	Reconstruct a 2-Row Binary Matrix	重构 2 行二进制矩阵	reconstruct-a-2-row-binary-matrix	weekly-contest-162	Q2
 1505.8249995300	1780	Check if Number is a Sum of Powers of Three	判断一个数字是否可以表示成三的幂的和	check-if-number-is-a-sum-of-powers-of-three	biweekly-contest-47	Q2
@@ -1753,6 +1759,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 1455.8516200241	2391	Minimum Amount of Time to Collect Garbage	收集垃圾的最少总时间	minimum-amount-of-time-to-collect-garbage	weekly-contest-308	Q3
 1454.9306123736	3727	Maximum Alternating Sum of Squares	最大交替平方和	maximum-alternating-sum-of-squares	weekly-contest-473	Q2
 1454.7459647138	2094	Finding 3-Digit Even Numbers	找出 3 位偶数	finding-3-digit-even-numbers	weekly-contest-270	Q1
+1454.6464263576	4144	Sum of Subarray Extremum Ratios I	子数组极值比之和 I	sum-of-subarray-extremum-ratios-i	biweekly-contest-198	Q1
 1454.5942017003	2487	Remove Nodes From Linked List	从链表中移除节点	remove-nodes-from-linked-list	weekly-contest-321	Q3
 1454.5936466211	3325	Count Substrings With K-Frequency Characters I	字符至少出现 K 次的子字符串 I	count-substrings-with-k-frequency-characters-i	weekly-contest-420	Q2
 1454.3901912166	1846	Maximum Element After Decreasing and Rearranging	减小和重新排列数组后的最大元素	maximum-element-after-decreasing-and-rearranging	biweekly-contest-51	Q3
@@ -2154,6 +2161,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 1306.2821637677	1984	Minimum Difference Between Highest and Lowest of K Scores	学生分数的最小差值	minimum-difference-between-highest-and-lowest-of-k-scores	weekly-contest-256	Q1
 1306.0704191448	3678	Smallest Absent Positive Greater Than Average	大于平均值的最小未出现正整数	smallest-absent-positive-greater-than-average	biweekly-contest-165	Q1
 1305.3350602668	3602	Hexadecimal and Hexatrigesimal Conversion	十六进制和三十六进制转化	hexadecimal-and-hexatrigesimal-conversion	biweekly-contest-160	Q1
+1305.0126654907	4148	Total Character Score	字符总分	total-character-score	weekly-contest-533	Q1
 1304.1180812515	2657	Find the Prefix Common Array of Two Arrays	找到两个数组的前缀公共数组	find-the-prefix-common-array-of-two-arrays	biweekly-contest-103	Q2
 1303.7347742929	2697	Lexicographically Smallest Palindrome	字典序最小回文串	lexicographically-smallest-palindrome	weekly-contest-346	Q2
 1303.5594588137	2331	Evaluate Boolean Binary Tree	计算布尔二叉树的值	evaluate-boolean-binary-tree	biweekly-contest-82	Q1
