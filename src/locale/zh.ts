@@ -12,4 +12,5 @@ export default {
   problemName: "题目名称",
   contestName: "竞赛名称",
   rating: "分数",
+  invalidRatingInterval: "最低分不能大于最高分",
 };

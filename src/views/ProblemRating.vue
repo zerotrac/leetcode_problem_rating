@@ -67,13 +67,14 @@
     </div>
     <div class="content">
       <el-table
+        ref="table"
         :data="problemSetShow"
         border
         stripe
         style="width: 90%"
         :table-layout="'auto'"
         @sort-change="sortChange"
-        :default-sort="{ prop: 'ID', order: 'descending' }"
+        :default-sort="{ prop: sortInfo.prop, order: sortInfo.order }"
       >
         <el-table-column prop="ID" label="ID" width="180" sortable="custom" />
         <el-table-column :label="$t('problemName')">
@@ -112,12 +113,12 @@
     </div>
     <div class="footer">
       <el-pagination
-        :page-sizes="[10, 15, 20, 30, 40, 50, 100]"
+        :page-sizes="pageSizes"
         v-model:page-size="pageSize"
         layout="total, sizes, prev, pager, next, jumper"
         :total="filterProblemSet.length"
         v-model:current-page="currentPage"
-        @current-change="currentChange"
+        @current-change="pageChange"
         @size-change="sizeChange"
       />
     </div>
@@ -125,10 +126,19 @@
 </template>
 
 <script lang="ts" setup>
-import { reactive, onMounted, ref } from "vue";
+import { reactive, onMounted, ref, watch } from "vue";
 import axios, { AxiosResponse } from "axios";
-import { ElMessage } from "element-plus";
+import { ElMessage, ElTable } from "element-plus";
 import { useI18n } from "vue-i18n";
+import { useRoute, useRouter } from "vue-router";
+import {
+  pageSizes,
+  parseTableState,
+  SortOrder,
+  SortProp,
+  TableState,
+  toQuery,
+} from "./tableState";
 
 const url = "./data.json";
 
@@ -148,26 +158,32 @@ interface Problem {
   ContestHrefZH: string | null;
 }
 interface SortInfo {
-  prop: "Rating" | "ID";
-  order: string;
+  prop: SortProp;
+  order: SortOrder;
 }
 
 let i18n = useI18n();
 let locale = i18n.locale;
-let left = ref(null);
-let right = ref(null);
-let sortInfo = reactive({
-  prop: "ID",
-  order: "descending",
-} as SortInfo);
+const route = useRoute();
+const router = useRouter();
 const pageSizeCache = localStorage.getItem("pageSize");
-let pageSize = ref(pageSizeCache ? parseInt(pageSizeCache) : 15);
-let contestIndex = ref(null);
+let savedPageSize = pageSizeCache ? parseInt(pageSizeCache) : 15;
+let appliedState = parseTableState(route.query, savedPageSize);
+const table = ref<InstanceType<typeof ElTable>>();
+let left = ref(appliedState.left);
+let right = ref(appliedState.right);
+let sortInfo = reactive({
+  prop: appliedState.sortProp,
+  order: appliedState.sortOrder,
+} as SortInfo);
+let pageSize = ref(appliedState.pageSize);
+let contestIndex = ref(appliedState.contestIndex);
 const problemSetAll: Array<Problem> = reactive([]);
 const problemSetShow: Array<Problem> = reactive([]);
 const filterProblemSet: Array<Problem> = reactive([]);
-let keyword = ref("");
-let currentPage = ref(1);
+let keyword = ref(appliedState.keyword);
+let currentPage = ref(appliedState.page);
+let isLoaded = false;
 onMounted(() => {
   axios.get(url).then((res: AxiosResponse<Array<Problem>>) => {
     const problems = res.data;
@@ -179,11 +195,57 @@ onMounted(() => {
       problemSetAll.push(item);
       filterProblemSet.push(item);
     });
-    query();
+    isLoaded = true;
+    restoreFromUrl();
   });
 });
 
+watch(
+  () => route.query,
+  () => {
+    if (isLoaded && !isShowing(parseTableState(route.query, savedPageSize))) {
+      restoreFromUrl();
+    }
+  }
+);
+
+function isShowing(state: TableState) {
+  return (
+    JSON.stringify(toQuery(state, savedPageSize)) ===
+    JSON.stringify(toQuery(appliedState, savedPageSize))
+  );
+}
+
+function restoreFromUrl() {
+  const state = parseTableState(route.query, savedPageSize);
+  keyword.value = state.keyword;
+  contestIndex.value = state.contestIndex;
+  left.value = state.left;
+  right.value = state.right;
+  sortInfo.prop = state.sortProp;
+  sortInfo.order = state.sortOrder;
+  pageSize.value = state.pageSize;
+  filterProblems();
+  const lastPage = Math.max(
+    1,
+    Math.ceil(filterProblemSet.length / state.pageSize)
+  );
+  currentPage.value = Math.min(state.page, lastPage);
+  appliedState = { ...state, page: currentPage.value };
+  table.value?.sort(sortInfo.prop, sortInfo.order);
+  currentChange();
+  router.replace({ query: toQuery(appliedState, savedPageSize) });
+}
+
+function saveToUrl(changes: Partial<TableState>) {
+  appliedState = { ...appliedState, ...changes };
+  router.push({ query: toQuery(appliedState, savedPageSize) });
+}
+
 function sortChange(s: SortInfo) {
+  if (s.prop === sortInfo.prop && s.order === sortInfo.order) {
+    return;
+  }
   if (s.prop == null) {
     sortInfo.order = "descending";
     sortInfo.prop = "ID";
@@ -213,20 +275,43 @@ function currentChange() {
   }
 }
 
+function pageChange() {
+  currentChange();
+  saveToUrl({ page: currentPage.value });
+}
+
 function sizeChange() {
   currentPage.value = 1;
+  savedPageSize = pageSize.value;
   localStorage.setItem("pageSize", String(pageSize.value));
   currentChange();
+  saveToUrl({ page: 1, pageSize: pageSize.value });
 }
 
 function query() {
   if (left.value != null && right.value != null && right.value < left.value) {
     ElMessage.error({
-      message: "left must less than right",
+      message: i18n.t("invalidRatingInterval"),
       duration: 1000,
     });
     return;
   }
+  filterProblems();
+  currentPage.value = 1;
+  currentChange();
+  saveToUrl({
+    keyword: keyword.value.trim(),
+    contestIndex: contestIndex.value,
+    left: left.value,
+    right: right.value,
+    sortProp: sortInfo.prop,
+    sortOrder: sortInfo.order,
+    page: 1,
+    pageSize: pageSize.value,
+  });
+}
+
+function filterProblems() {
   filterProblemSet.length = 0;
   problemSetAll.forEach((item) => {
     if (keyword.value.trim().length > 0) {
@@ -261,7 +346,6 @@ function query() {
       return a[sortInfo.prop] - b[sortInfo.prop];
     }
   });
-  sizeChange();
 }
 
 function reset() {
@@ -271,6 +355,8 @@ function reset() {
   right.value = null;
   sortInfo.order = "descending";
   sortInfo.prop = "ID";
+  pageSize.value = savedPageSize;
+  table.value?.sort(sortInfo.prop, sortInfo.order);
   query();
 }
 </script>
