@@ -294,6 +294,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 2344.3664724791	2478	Number of Beautiful Partitions	完美分割的方案数	number-of-beautiful-partitions	weekly-contest-320	Q4
 2343.9866471772	3547	Maximum Sum of Edge Values in a Graph	图中边值的最大和	maximum-sum-of-edge-values-in-a-graph	weekly-contest-449	Q3
 2343.4108764468	4095	Count Frequency Staircase Subarrays II	统计频次阶梯子数组的数目 II	count-frequency-staircase-subarrays-ii	weekly-contest-525	Q4
+2342.5948629301	4156	Number of Subarrays With Bitwise AND Equal to GCD II	按位与等于最大公约数的子数组数目 II	number-of-subarrays-with-bitwise-and-equal-to-gcd-ii	weekly-contest-534	Q4
 2341.4506355884	810	Chalkboard XOR Game	黑板异或游戏	chalkboard-xor-game	weekly-contest-78	Q4
 2336.5210003185	1505	Minimum Possible Integer After at Most K Adjacent Swaps On Digits	最多 K 次交换相邻数位后得到的最小整数	minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits	weekly-contest-196	Q4
 2336.5202025025	3444	Minimum Increments for Target Multiples in an Array	使数组包含目标值倍数的最少增量	minimum-increments-for-target-multiples-in-an-array	weekly-contest-435	Q3
@@ -971,6 +972,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 1850.5506342426	1477	Find Two Non-overlapping Sub-arrays Each With Target Sum	找两个和为目标值且不重叠的子数组	find-two-non-overlapping-sub-arrays-each-with-target-sum	biweekly-contest-28	Q3
 1850.4091449367	1775	Equal Sum Arrays With Minimum Number of Operations	通过最少操作次数使数组的和相等	equal-sum-arrays-with-minimum-number-of-operations	weekly-contest-230	Q3
 1849.8122180044	2059	Minimum Operations to Convert Number	转化数字的最小运算数	minimum-operations-to-convert-number	weekly-contest-265	Q3
+1849.5541119828	4155	Number of Subarrays With Bitwise AND Equal to GCD I	按位与等于最大公约数的子数组数目 I	number-of-subarrays-with-bitwise-and-equal-to-gcd-i	weekly-contest-534	Q3
 1849.0388401196	3176	Find the Maximum Length of a Good Subsequence I	求出最长好子序列 I	find-the-maximum-length-of-a-good-subsequence-i	biweekly-contest-132	Q3
 1848.7382534340	4122	Earliest Signal Activation Times	信号激活的最早时刻	earliest-signal-activation-times	weekly-contest-529	Q3
 1848.5480405143	3180	Maximum Total Reward Using Operations I	执行操作可获得的最大总奖励 I	maximum-total-reward-using-operations-i	weekly-contest-401	Q3
@@ -1845,6 +1847,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 1422.3308967485	2606	Find the Substring With Maximum Cost	找到最大开销的子字符串	find-the-substring-with-maximum-cost	biweekly-contest-101	Q2
 1421.9944676861	1630	Arithmetic Subarrays	等差子数组	arithmetic-subarrays	weekly-contest-212	Q2
 1421.7251191403	2326	Spiral Matrix IV	螺旋矩阵 IV	spiral-matrix-iv	weekly-contest-300	Q2
+1421.7051807345	4154	Permutation Difference Between Two Strings II	两个字符串的排列差 II	permutation-difference-between-two-strings-ii	weekly-contest-534	Q2
 1421.6541140049	1360	Number of Days Between Two Dates	日期之间隔几天	number-of-days-between-two-dates	weekly-contest-177	Q1
 1421.2624065513	1033	Moving Stones Until Consecutive	移动石子直到连续	moving-stones-until-consecutive	weekly-contest-134	Q1
 1420.3698647434	2760	Longest Even Odd Subarray With Threshold	最长奇偶子数组	longest-even-odd-subarray-with-threshold	weekly-contest-352	Q1
@@ -2121,6 +2124,7 @@ Rating	ID	Title	Title ZH	Title Slug	Contest Slug	Problem Index
 1321.9346201204	1694	Reformat Phone Number	重新格式化电话号码	reformat-phone-number	weekly-contest-220	Q1
 1321.2748903388	1582	Special Positions in a Binary Matrix	二进制矩阵中的特殊位置	special-positions-in-a-binary-matrix	weekly-contest-206	Q1
 1320.6485731562	2079	Watering Plants	给植物浇水	watering-plants	weekly-contest-268	Q2
+1319.6947934875	4153	Maximum Reachable Level	最大可达等级	maximum-reachable-level	weekly-contest-534	Q1
 1319.4417036875	3572	Maximize Y‑Sum by Picking a Triplet of Distinct X‑Values	选择不同 X 值三元组使 Y 值之和最大	maximize-ysum-by-picking-a-triplet-of-distinct-xvalues	biweekly-contest-158	Q1
 1319.3161840109	3908	Valid Digit Number	有效数字整数	valid-digit-number	biweekly-contest-181	Q1
 1317.9521104466	999	Available Captures for Rook	可以被一步捕获的棋子数	available-captures-for-rook	weekly-contest-125	Q2
